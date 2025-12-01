@@ -1,1 +1,5 @@
-teste
+dist/
+node_modules/
+.wrangler/
+.dev.vars
+worker-configuration.d.ts
